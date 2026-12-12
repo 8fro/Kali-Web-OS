@@ -33,13 +33,8 @@ An ongoing educational project building a browser-based Linux desktop environmen
 ## Screenshots
 
 ### Desktop & App Launcher
-![Kali Web OS Desktop](screenshots/desktop.png)
 
-### Kali Terminal (FastAPI WebSocket Connected)
-![Kali Web OS Terminal](screenshots/terminal.png)
 
-### Ongoing Phase 2 Module Preview
-![Kali Web OS Phase 2](screenshots/phase2-wip.png)
 
 ---
 
