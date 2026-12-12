@@ -1,0 +1,23 @@
+# Draft Dockerfile for Phase 2: Browser-Accessible Kali Linux Container
+# Status: Planned / Exploring (not required to run the Phase 1/FastAPI dev build)
+
+FROM kalilinux/kali-rolling
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash \
+    coreutils \
+    iputils-ping \
+    curl \
+    net-tools \
+    nmap \
+    python3 \
+    && apt-get clean \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN useradd -m -s /bin/bash kali
+USER kali
+WORKDIR /home/kali
+
+CMD ["/bin/bash"]

@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+_site/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
