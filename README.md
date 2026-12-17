@@ -57,3 +57,9 @@ cd Web_Based_Ubuntu_Linux\app
 npm.cmd run dev
 ```
 Open **`http://localhost:3000`** in your browser.
+
+
+
+Live Demo
+
+Try Kali Web OS directly in your browser: https://kaliwebos.vercel.app
